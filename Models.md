@@ -23,6 +23,13 @@ flashcard.setAnswer("WHO!?");
 flashcard.save();
 ```
 
+To notify if the user guessed right or wrong:
+```java
+flashcard.incrementRights();
+// or
+flashcard.incrementWrongs();
+```
+
 ### Helper methods
 To get a list of stackcards that belong to an owner, use this:
 
@@ -42,3 +49,6 @@ To get a particular flashcard or stackcard by key:
 Flashcard.find(*key*);
 Stackcard.find(*key*);
 ```
+
+## TODO:
+In the future I'm going to add `stack.getStats()` and `stack.clearStats()` methods.
